@@ -10,7 +10,7 @@ def get_base64_image(image_path):
             return base64.b64encode(img_file.read()).decode()
     return None
 
-img_base64 = get_base64_image("profile.jpg")
+img_base64 = get_base64_image("profile.png")
 img_html = (
     f'<img src="data:image/jpeg;base64,{img_base64}" class="profile-pic" alt="Golla Vinay Kumar">'
     if img_base64
