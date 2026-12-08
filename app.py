@@ -12,7 +12,7 @@ def get_base64_image(image_path):
 
 img_base64 = get_base64_image("profile.jpeg")
 img_html = (
-    f'<img src="data:image/jpeg;base64,{img_base64}" class="profile-pic" alt="Golla Vinay Kumar">'
+    f'<div class="profile-wrapper"><img src="data:image/jpeg;base64,{img_base64}" class="profile-pic" alt="Golla Vinay Kumar"></div>'
     if img_base64
     else '<div class="profile-placeholder">GV</div>'
 )
@@ -57,15 +57,26 @@ section[data-testid="stSidebar"] * {
     margin-bottom: 32px;
 }
 
-.profile-pic {
+.profile-wrapper {
     width: 170px;
     height: 170px;
     border-radius: 50%;
-    object-fit: cover;
-    object-position: top;
+    overflow: hidden;
     border: 3px solid #38bdf8;
     box-shadow: 0 0 28px rgba(56, 189, 248, 0.35);
     flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.profile-pic {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+    object-position: center 15% !important;
+    transform: scale(1.6);
+    display: block;
 }
 
 .profile-placeholder {
