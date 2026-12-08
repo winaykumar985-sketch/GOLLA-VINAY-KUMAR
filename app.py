@@ -62,19 +62,21 @@ section[data-testid="stSidebar"] * {
     height: 170px;
     border-radius: 50%;
     overflow: hidden;
+    background-color: #ffffff;
     border: 3px solid #38bdf8;
     box-shadow: 0 0 28px rgba(56, 189, 248, 0.35);
     flex-shrink: 0;
     display: flex;
-    align-items: center;
+    align-items: flex-end;
     justify-content: center;
 }
 
 .profile-pic {
     width: 100% !important;
     height: 100% !important;
-    object-fit: cover !important;
-    object-position: center 20% !important;
+    object-fit: contain !important;
+    object-position: center bottom !important;
+    transform: scale(1.08);
     display: block;
 }
 
