@@ -74,8 +74,7 @@ section[data-testid="stSidebar"] * {
     width: 100% !important;
     height: 100% !important;
     object-fit: cover !important;
-    object-position: center 15% !important;
-    transform: scale(1.6);
+    object-position: center 20% !important;
     display: block;
 }
 
