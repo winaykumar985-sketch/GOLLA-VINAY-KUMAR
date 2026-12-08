@@ -62,21 +62,19 @@ section[data-testid="stSidebar"] * {
     height: 170px;
     border-radius: 50%;
     overflow: hidden;
-    background-color: #ffffff;
     border: 3px solid #38bdf8;
     box-shadow: 0 0 28px rgba(56, 189, 248, 0.35);
     flex-shrink: 0;
     display: flex;
-    align-items: flex-end;
+    align-items: center;
     justify-content: center;
 }
 
 .profile-pic {
     width: 100% !important;
     height: 100% !important;
-    object-fit: contain !important;
-    object-position: center bottom !important;
-    transform: scale(1.08);
+    object-fit: cover !important;
+    object-position: center 20% !important;
     display: block;
 }
 
@@ -282,7 +280,7 @@ with st.sidebar:
             Target Roles
         </div>
         <div style="font-size: 0.92rem; line-height: 1.6;">
-            Entry-level Technical, MIS, or Business Analytics
+             Business Analytics
         </div>
     </div>
     """, unsafe_allow_html=True)
